@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "720070484708",
+    "project_id": "levelup-a2193",
+    "storage_bucket": "levelup-a2193.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720070484708:android:2c640af8b2d8ff4d1042f1",
+        "android_client_info": {
+          "package_name": "com.example.levelup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfyetm5IF_qhrfOOFi7Fdh6UTGFwFVIFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720070484708:android:793f45f0b4b5ff071042f1",
+        "android_client_info": {
+          "package_name": "com.example.pucitalkyapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfyetm5IF_qhrfOOFi7Fdh6UTGFwFVIFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
